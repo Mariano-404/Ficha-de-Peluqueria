@@ -1,0 +1,25 @@
+<h2>Registre a la Clienta</h2>
+
+<app-mostrar-errores [errores]="errores"></app-mostrar-errores>
+
+<form class="flex" [formGroup]="form">
+    
+        <mat-form-field class="inp1" appearance="outline">
+            <label>Nombre</label>
+            <input matInput type="text" [formControl]="form.controls.nombre" placeholder="Colocar Nombre">
+            <mat-error>{{obtenerErrorCampoNombr()}}</mat-error>
+        </mat-form-field>
+
+        <mat-form-field appearance="outline">
+            <label>Apellido</label>
+            <input matInput type="text" [formControl]="form.controls.apellido" placeholder="Colocar Apellido">
+            <mat-error>{{obtenerErrorCampoApell()}}</mat-error>
+        </mat-form-field>
+
+        <button mat-flat-button type="button" (click)="enviarClienta()"
+            [disabled]="form.invalid">Guardar</button>
+
+            <button class="btn1" mat-flat-button [routerLink]="['/']">Volver</button>
+   
+
+</form>

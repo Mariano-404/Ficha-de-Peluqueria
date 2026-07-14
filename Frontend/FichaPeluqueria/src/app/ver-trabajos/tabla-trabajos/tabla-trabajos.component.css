@@ -1,0 +1,19 @@
+.tabla-container {
+  width: 100%;
+  margin-top: 16px;
+}
+
+table {
+  width: 100%;
+}
+
+.sin-datos {
+  margin-top: 16px;
+  text-align: center;
+  color: #777;
+}
+
+.sin-materiales {
+  font-style: italic;
+  color: #999;
+}

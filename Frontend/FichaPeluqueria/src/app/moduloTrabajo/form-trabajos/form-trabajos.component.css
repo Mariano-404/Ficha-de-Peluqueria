@@ -1,0 +1,28 @@
+h2{
+    margin-left: 1rem;
+    text-align: center;
+}
+
+mat-form-field {
+     display: block;
+     width: 20rem;
+     border-radius: 2rem;
+       margin-top: 0.5rem;
+   margin-left: 38rem;
+}
+
+button{
+    width: 15rem;
+    margin-left: 40rem;
+}
+
+.inp1{
+    margin-top: 10rem;
+}
+
+.btn1{
+    width: 6rem;
+    height: 45px;
+    float: right;
+
+}

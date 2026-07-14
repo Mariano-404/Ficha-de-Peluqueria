@@ -1,0 +1,29 @@
+/* You can add global styles to this file, and also import other style files */
+
+html, body { height: 100%; }
+body { margin: 0; font-family: Roboto, "Helvetica Neue", sans-serif; }
+
+
+.sidenav .mat-mdc-text-field-wrapper {
+  background-color: #f8caed !important;
+}
+
+/* Quitar borde inferior */
+.sidenav .mat-mdc-form-field-focus-overlay {
+  background-color: transparent !important;
+}
+
+/* Color del texto */
+.sidenav .mat-mdc-select-value {
+  color: #000;
+}
+
+/* Color del label */
+.sidenav .mat-mdc-floating-label {
+  color: #000;
+}
+
+/* Icono flecha */
+.sidenav .mat-mdc-select-arrow {
+  color: #000;
+}

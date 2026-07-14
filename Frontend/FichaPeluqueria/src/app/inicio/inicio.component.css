@@ -1,0 +1,17 @@
+.btn{
+    display: flex;
+    margin-left: 1rem;
+}
+
+button{
+    margin-top: 0.6rem;
+    margin-left: 1rem;
+}
+
+h2{
+    text-align: center;
+}
+
+.gsfe{
+    margin-left: 72rem;
+}

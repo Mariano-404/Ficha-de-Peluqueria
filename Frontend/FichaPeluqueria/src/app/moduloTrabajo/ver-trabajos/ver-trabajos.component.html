@@ -1,0 +1,13 @@
+<div class="btn">
+    <h4>Agregar Trabajo</h4>
+    <button mat-button [routerLink]="['/FormularioTrabajos', idClienta]">
+        Agregar
+    </button>
+</div>
+
+<h2>TRABAJOS</h2>
+
+<app-tabla-trabajos [clientaId]="idClienta"></app-tabla-trabajos>
+
+<button class="btn1" mat-flat-button [routerLink]="['/']">Volver</button>
+

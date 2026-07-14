@@ -1,0 +1,19 @@
+.sidenav-container {
+  height: 100vh;
+}
+
+.sidenav {
+  width: 220px;
+  background-color: #f8caed;
+}
+
+.content {
+  padding: 16px;
+}
+
+mat-icon {
+  margin-right: 8px;
+}
+
+
+

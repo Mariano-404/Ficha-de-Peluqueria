@@ -1,0 +1,6 @@
+@FichaPeluqueriaAPI_HostAddress = http://localhost:5018
+
+GET {{FichaPeluqueriaAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

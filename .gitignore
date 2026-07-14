@@ -1,0 +1,17 @@
+# Angular
+Frontend/node_modules/
+Frontend/dist/
+Frontend/.angular/
+
+# ASP.NET
+Backend/bin/
+Backend/obj/
+
+# Visual Studio
+.vs/
+
+# VS Code
+.vscode/
+
+# Logs
+*.log

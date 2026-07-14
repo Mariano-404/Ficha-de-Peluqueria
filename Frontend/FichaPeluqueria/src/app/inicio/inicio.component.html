@@ -1,0 +1,49 @@
+<div class="btn">
+    <h4>Agregar Clienta</h4>
+    <a routerLink="TrabajoClientas">
+        <button mat-button="elevation">Agregar</button>
+    </a>
+    <a class="gsfe" routerLink="GestionFechas">
+        <button mat-button="elevation">Gestionar Fechas</button>
+    </a>
+</div>
+
+<h2>CLIENTAS</h2>
+
+<div>
+
+    <app-listado-generico [listado]="clientas" >
+
+        <div contenido class="mat-elevation-z8">
+            <table mat-table [dataSource]="clientas">
+                <ng-container matColumnDef="id">
+                    <th mat-header-cell *matHeaderCellDef>Id</th>
+                    <td mat-cell *matCellDef="let elemento">{{elemento.id}}</td>
+                </ng-container>
+
+                <ng-container matColumnDef="nombre">
+                    <th mat-header-cell *matHeaderCellDef>Nombre</th>
+                    <td mat-cell *matCellDef="let elemento">{{elemento.nombre}}</td>
+                </ng-container>
+
+                <ng-container matColumnDef="apellido">
+                    <th mat-header-cell *matHeaderCellDef>Apellido</th>
+                    <td mat-cell *matCellDef="let elemento">{{elemento.apellido}}</td>
+                </ng-container>
+
+                <ng-container matColumnDef="acciones">
+                    <th mat-header-cell *matHeaderCellDef>Acciones</th>
+                    <td mat-cell *matCellDef="let elemento">
+                        <button mat-flat-button (click)="vertrabajo(elemento.id)">Ver Trabajos</button>
+                    </td>
+
+                </ng-container>
+
+                <tr mat-header-row *matHeaderRowDef="ColumnasAMostrar"></tr>
+                <tr mat-row *matRowDef="let row; columns: ColumnasAMostrar;"></tr>
+            </table>
+
+        </div>
+
+    </app-listado-generico>
+</div>
